@@ -1,0 +1,2 @@
+# Pictalk Frontend Structure (Nuxtjs)
+
