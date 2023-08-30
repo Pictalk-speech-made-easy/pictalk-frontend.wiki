@@ -1,0 +1,1 @@
+(Fixed) Clipboard for Blob object not working on IOS: https://stackoverflow.com/questions/76797478/copy-canvas-content-to-clipboard-in-javascript-in-ios
